@@ -9,3 +9,6 @@ SlackBotを作る方法
     * howdyaiが作ったslack特化型botFW
     * JavaScriptで書く
 4. そのほか
+
+* https://my.slack.com/services/new/bot　からトークンをとるらしいが、ブラウザからだとどうたどるのかわからん
+    * うまくリダイレクトされて適切なページに行ける
